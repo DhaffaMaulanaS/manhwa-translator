@@ -33,7 +33,7 @@ docker run -p 7860:7860 manhwa-translator
 ```
 Data ditaruh di `data/<slug>/` (`info.json`, `cover.*`, dan folder chapter berisi gambar halaman).
 
-## Limitasi (jujur)
+## Limitasi
 - *SFX* yang kebetulan berada di atas bidang polos/gradien bisa lolos sebagai teks → bisa dihapus manual lewat editor.
 - Akurasi OCR Korea tidak 100% (salah-baca karakter mungkin terjadi).
 - OCR di CPU gratis ~8 detik/halaman (di-cache setelah proses pertama).
